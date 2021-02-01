@@ -34,10 +34,11 @@ Sometimes these interfaces are dedicated for readonly or writeonly access.
 This provides a lot of flexibility over the API.
 Such interfaces have an indicator at the very end of their name.
 
-| Indicator | Meaning   |
-| --------- | --------- |
-| R         | Readonly  |
-| W         | Writeonly |
+| Indicator | Meaning               |
+| --------- | --------------------- |
+| R         | Readonly              |
+| W         | Writeonly             |
+| RW        | Read and Write access |
 
 ## Query parameters
 
